@@ -34,6 +34,10 @@ Ablation variants (narrow-spacing coupling and removing the auxiliary inductive 
 
 While the pole-interleaving mechanism proved feasible in principle and in schematic-level ablation, evaluating the passive assumptions prior to physical layout showed that the required high-`Q` inductors / ideal transformer coupling factors are overly optimistic for direct realization in a real 65nm silicon layout. Rather than pursuing an unrealistic layout claim, the work concludes honestly at the schematic feasibility stage and documents the gap between ideal-passive pre-sim and realizable EM/PEX-verified silicon.
 
+## 📄 Full Thesis PDF (70 pages, Chinese)
+
+👉 **[SYSU_Undergraduate_Thesis_5.8GHz_CMOS_PA.pdf](docs/SYSU_Undergraduate_Thesis_5.8GHz_CMOS_PA.pdf)**
+
 ## Contact
 
 - Author: Yu Jilie (B.Eng., Sun Yat-sen University → M.Eng., Peking University) · `2601210535@pku.edu.cn`
