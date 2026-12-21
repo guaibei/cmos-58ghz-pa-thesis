@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 210" width="940" height="210">
+  <rect width="940" height="210" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.2"/>
+  <text x="28" y="34" fill="#111827" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700">5.8 GHz Wideband Differential CMOS PA — Abstract Topology (1.8 V Supply)</text>
+  <text x="28" y="52" fill="#6B7280" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="11">High-level block diagram only (no foundry PDK cells or transistor-level schematics)</text>
+  <defs>
+    <marker id="paArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1E3A5F"/>
+    </marker>
+  </defs>
+  <rect x="34" y="92" width="102" height="72" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4"/>
+  <text x="85" y="124" text-anchor="middle" fill="#111827" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700">RF Input</text>
+  <text x="85" y="143" text-anchor="middle" fill="#6B7280" font-family="'Consolas', monospace" font-size="10.5">50 Ω Single</text>
+
+  <rect x="174" y="84" width="194" height="88" rx="8" fill="#EFF6FF" stroke="#1E3A5F" stroke-width="1.7"/>
+  <text x="271" y="114" text-anchor="middle" fill="#1E3A5F" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700">Input Balun +</text>
+  <text x="271" y="132" text-anchor="middle" fill="#1E3A5F" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700">Pole-Interleaving</text>
+  <text x="271" y="153" text-anchor="middle" fill="#475569" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="10">奇偶模极交错宽带匹配 (BW +47.8%)</text>
+
+  <rect x="406" y="84" width="184" height="88" rx="8" fill="#111827" stroke="#111827" stroke-width="1.6"/>
+  <text x="498" y="114" text-anchor="middle" fill="#FAFAFA" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700">Diff. Cascode Core</text>
+  <text x="498" y="134" text-anchor="middle" fill="#E5E7EB" font-family="'Consolas', monospace" font-size="10.5">VDD = 1.8 V · Class-AB</text>
+  <text x="498" y="153" text-anchor="middle" fill="#9CA3AF" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="10">全差分共源共栅功率级</text>
+
+  <rect x="628" y="84" width="168" height="88" rx="8" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.6"/>
+  <text x="712" y="114" text-anchor="middle" fill="#0F766E" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700">Output Balun</text>
+  <text x="712" y="133" text-anchor="middle" fill="#374151" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="10.5">Cripps Load-Pull</text>
+  <text x="712" y="153" text-anchor="middle" fill="#6B7280" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="10">17.2 dBm / 36.5% PAE</text>
+
+  <rect x="832" y="92" width="80" height="72" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.4"/>
+  <text x="872" y="124" text-anchor="middle" fill="#111827" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="700">RF Out</text>
+  <text x="872" y="143" text-anchor="middle" fill="#6B7280" font-family="'Consolas', monospace" font-size="10.5">50 Ω</text>
+
+  <line x1="136" y1="128" x2="171" y2="128" stroke="#1E3A5F" stroke-width="1.8" marker-end="url(#paArr)"/>
+  <line x1="368" y1="128" x2="403" y2="128" stroke="#1E3A5F" stroke-width="1.8" marker-end="url(#paArr)"/>
+  <line x1="590" y1="128" x2="625" y2="128" stroke="#1E3A5F" stroke-width="1.8" marker-end="url(#paArr)"/>
+  <line x1="796" y1="128" x2="829" y2="128" stroke="#1E3A5F" stroke-width="1.8" marker-end="url(#paArr)"/>
+</svg>
