@@ -82,5 +82,5 @@ The pole-interleaving principle proved effective in theory and schematic ablatio
 ---
 
 <div align="center">
-  <sub>Author: Yu Jilie (B.Eng., Sun Yat-sen University → M.Eng., Peking University) · <a href="mailto:2601210535@pku.edu.cn">2601210535@pku.edu.cn</a></sub>
+  <sub>Author: Yu Jilie (B.Eng., Sun Yat-sen University → M.Eng., Peking University) · <a href="mailto:2601210535@stu.pku.edu.cn">2601210535@stu.pku.edu.cn</a></sub>
 </div>
