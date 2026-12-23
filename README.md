@@ -35,20 +35,24 @@
 
 ## 中文解读
 
+**本科毕业设计 · 2026.01–2026.06 · Cadence SpectreRF · 65 nm CMOS**
+
+四组对照采用[论文表 4-7，PDF 第 58 页](docs/SYSU_Undergraduate_Thesis_5.8GHz_CMOS_PA.pdf#page=58)，输入功率为 8.5 dBm。表 4-8 用于跨文献对比，所列 18.5 dB 未用于下述同条件增益比较。
+
 ### 1. 研究背景与核心思路
 
 紧凑型 CMOS 射频功放在 **5.8 GHz** 附近常受限于输入匹配带宽偏窄，导致宽带信号失真与回波损耗恶化。本论文设计了一款 **1.8 V 供电**的全差分 Cascode（Class-AB 偏置）功放架构，重点通过**奇偶模极交错（Pole-Interleaving）宽带输入匹配网络**配合 **Cripps 负载牵引输出匹配**，在保持增益与效率的同时大幅拓宽大信号输入匹配带宽。
 
 ### 2. 主要原理图前仿结果（TT 27 °C，理想无源假设）
 
-| 指标 | 单极点基准 | 本文宽间距极交错 | 变化 |
+| 指标 | 极点重合基准 | 本文宽间距极交错 | 变化 |
 | :--- | :---: | :---: | :---: |
 | 大信号输入匹配带宽（`\|S11,LS\| ≤ −10 dB`） | `2.03 GHz` | **`3.00 GHz`** | **+47.8%** |
 | 大信号峰值增益 | `16.2 dB` | **`17.9 dB`** | **+1.7 dB** |
 | 饱和输出功率（`Psat`） | — | **`17.2 dBm`** | — |
 | 峰值功率附加效率（`PAE`） | — | **`36.5%`** | — |
 
-论文同时补充了**无辅助支路（2.39 GHz / 16.5 dB）**与**窄间距交错（2.71 GHz / 17.2 dB）**两组消融对照，从物理上验证了双极点交错拓宽带宽的机理。
+论文同时补充了**去除二次谐波加强支路（2.39 GHz / 16.5 dB）**与**窄间距交错（2.71 GHz / 17.2 dB）**两组消融对照，从物理上验证了双极点交错拓宽带宽的机理。
 
 ### 3. 工程反思：为什么未继续推进物理版图？
 
@@ -64,9 +68,11 @@
 
 Compact CMOS power amplifiers near **5.8 GHz** often suffer from narrow input matching bandwidth. This **Sun Yat-sen University Outstanding Undergraduate Thesis** investigates a **1.8 V** differential Cascode (Class-AB biased) PA combining an **even/odd-mode pole-interleaving** input balun network with a **Cripps load-pull** output transformer.
 
-### Ablation Results (Ideal-Passive Schematic Pre-Sim, TT 27 °C)
+### Ablation results at 8.5 dBm input, TT 27 °C
 
-| Metric | Single-Pole Baseline | No Aux Branch | Narrow-Spacing | Wide-Spacing (Proposed) |
+The four-way schematic comparison uses Table 4-7 of the thesis, with ideal passive components.
+
+| Metric | Coincident poles | No second-harmonic enhancement branch | Narrow-Spacing | Wide-Spacing (Proposed) |
 | :--- | :---: | :---: | :---: | :---: |
 | Large-signal input BW (`\|S11,LS\| ≤ −10 dB`) | `2.03 GHz` | `2.39 GHz` | `2.71 GHz` | **`3.00 GHz (+47.8%)`** |
 | Peak large-signal gain | `16.2 dB` | `16.5 dB` | `17.2 dB` | **`17.9 dB (+1.7 dB)`** |
